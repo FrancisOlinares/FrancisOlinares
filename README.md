@@ -1,18 +1,18 @@
 # Hi there, I'm Francis Macline Olinares! 👋
 
-🎓 **BS Information Technology Student | New Era University**
+**BS Information Technology Student | New Era University**
 
-## 👨‍💻 About Me
+## About Me
 
 I am Francis Macline Olinares, a Bachelor of Science in Information Technology student at New Era University. I am interested in computers, software, and technology. I enjoy learning new things about programming and continuously improving my technical skills.
 
-## 🎓 Education
+## Education
 
 **Bachelor of Science in Information Technology**  
 New Era University  
 Present
 
-## 📜 Certifications
+## Certifications
 
 - [Oracle Cloud Infrastructure Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=B5B6EE32C095B9459890DE8CD5A1BB673A9E32B4FC028CCC6086CA471E5C4527)
 
@@ -22,24 +22,24 @@ Present
 
 - [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/5e65317a34f5427e9ea68828d21fc67d)
 
-## 🛠️ Skill Sets
+## Skill Sets
 
 - **Programming Languages:** Java, JavaScript
 - **Databases:** IBM DB2 Cloud
 - **Tools:** Lucidchart, Jaspersoft Studio, Eclipse
 - **Web Technologies:** HTML, CSS
 
-## 🏀 Hobbies & Interests
+## Hobbies & Interests
 
 - 🏀 Playing basketball
 - ☕ Exploring new cafes
 - 🏍️ Riding motorcycles
 
-## 📫 Connect With Me
+## Connect With Me
 
 - **LinkedIn:** [Francis Macline Olinares](https://www.linkedin.com/in/francis-macline-olinares-0b6651453/)
 - **Email:** [maclinefrancis@gmail.com](mailto:maclinefrancis@gmail.com)
 
 ---
 
-⭐ *Thanks for visiting my GitHub profile!*
+*Thanks for visiting my GitHub profile!*
