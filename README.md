@@ -1,4 +1,3 @@
-
 # Hi there, I'm Francis Macline Olinares! 👋
 
 🎓 **BS Information Technology Student | New Era University**
