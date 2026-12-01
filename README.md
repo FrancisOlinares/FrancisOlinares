@@ -8,9 +8,9 @@ I am Francis Macline Olinares, a Bachelor of Science in Information Technology s
 
 ## Education
 
-**Bachelor of Science in Information Technology**  
+**Bachelor of Science in Information Technology (BSIT)**  
 New Era University  
-Present
+2025 – Present
 
 ## Certifications
 
