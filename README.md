@@ -12,13 +12,14 @@ I am Francis Macline Olinares, a Bachelor of Science in Information Technology s
 New Era University  
 2025 – Present
 
+
 ## Certifications
 
-- [Oracle Cloud Infrastructure Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=B5B6EE32C095B9459890DE8CD5A1BB673A9E32B4FC028CCC6086CA471E5C4527)
+- [Oracle Cloud Infrastructure 2023 AI Certified Foundations Associate](https://catalog-education.oracle.com/ords/certview/sharebadge?id=B5B6EE32C095B9459890DE8CD5A1BB673A9E32B4FC028CCC6086CA471E5C4527)
 
-- [Oracle AI Database Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=AADDC286350CCF8F73EA67AC51233DD0DF27A1F10DDB1B5C4499E61B70DF97E6)
+- [Oracle Cloud Data Management 2023 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=AADDC286350CCF8F73EA67AC51233DD0DF27A1F10DDB1B5C4499E61B70DF97E6)
 
-- [Oracle Cloud Infrastructure Certified AI Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=07D3534759D9FC4B87ABBFD0914138738334A37C8B05348AECEFA7280E54FC75)
+- [Oracle Cloud Infrastructure 2023 Certified Foundations Associate](https://catalog-education.oracle.com/pls/certview/sharebadge?id=07D3534759D9FC4B87ABBFD0914138738334A37C8B05348AECEFA7280E54FC75)
 
 - [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/5e65317a34f5427e9ea68828d21fc67d)
 
