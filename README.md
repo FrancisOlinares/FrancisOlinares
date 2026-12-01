@@ -29,12 +29,6 @@ Present
 - **Tools:** Lucidchart, Jaspersoft Studio, Eclipse
 - **Web Technologies:** HTML, CSS
 
-## Hobbies & Interests
-
-- 🏀 Playing basketball
-- ☕ Exploring new cafes
-- 🏍️ Riding motorcycles
-
 ## Connect With Me
 
 - **LinkedIn:** [Francis Macline Olinares](https://www.linkedin.com/in/francis-macline-olinares-0b6651453/)
